@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e6b6b">
+<meta name="description" content="Describe the care you need in your own words. CareMatch ranks Delhi hospitals by service, distance, timing, cost and accessibility, and lists free government helplines.">
+<title>CareMatch – Find the right care in Delhi, faster</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e6b6b'/%3E%3Cpath d='M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z' fill='%23fff'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f7f6;--card:#fff;--ink:#12302f;--mute:#5a7170;--line:#d5e3e1;--teal:#0e6b6b;--teal2:#d7efec;--amber:#fff1d6;--amberink:#7a4b00;--red:#fde4e1;--redink:#9b1c10;--on:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0c1b1b;--card:#132928;--ink:#e6f2f0;--mute:#93b0ad;--line:#25423f;--teal:#5cc9c0;--teal2:#16403e;--amber:#3a2c10;--amberink:#f4cf8a;--red:#431a16;--redink:#ffb4a9;--on:#0c1b1b}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0c1b1b;--card:#132928;--ink:#e6f2f0;--mute:#93b0ad;--line:#25423f;--teal:#5cc9c0;--teal2:#16403e;--amber:#3a2c10;--amberink:#f4cf8a;--red:#431a16;--redink:#ffb4a9;--on:#0c1b1b}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:16px 16px 48px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15;margin:0}
+h1{font-size:clamp(30px,6vw,46px);letter-spacing:-.02em}
+h2{font-size:24px;margin-bottom:8px}
+a{color:var(--teal)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--card);padding:8px;z-index:5}
+header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:22px}
+.brand{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:20px;color:var(--teal);text-decoration:none}
+nav{display:flex;gap:14px;align-items:center;font-size:14px}
+nav a{text-decoration:none;font-weight:600}
+.tg{background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:4px 10px;font:inherit;font-size:13px;cursor:pointer}
+.lead{color:var(--mute);margin:10px 0 18px;max-width:60ch}
+.box{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:14px}
+.sel{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+label{font-size:13px;color:var(--mute);display:block}
+select{width:100%;margin-top:3px;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+textarea{width:100%;min-height:90px;border:0;border-top:1px solid var(--line);padding-top:10px;background:transparent;color:var(--ink);font:inherit;font-size:17px;resize:vertical;outline:0}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-top:8px}
+.meta{color:var(--mute);font-size:14px}
+kbd{border:1px solid var(--line);border-radius:4px;padding:0 5px;font-size:12px}
+.go{background:var(--teal);color:var(--on);border:0;border-radius:10px;padding:10px 20px;font:inherit;font-weight:700;cursor:pointer}
+.go:focus-visible,.ex:focus-visible,a:focus-visible,textarea:focus-visible,select:focus-visible,.tg:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.exs{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;align-items:center}
+.ex{background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:6px 12px;font:inherit;font-size:14px;text-align:left;cursor:pointer}
+.ex:hover{background:var(--teal2)}
+.safe{background:var(--amber);color:var(--amberink);border-radius:10px;padding:9px 12px;font-size:14px;margin-top:14px}
+.emerg{background:var(--red);color:var(--redink);border-radius:14px;padding:16px;margin-top:20px;font-size:17px}
+#out{margin-top:26px}
+.und{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 22px}
+.chip{background:var(--teal2);border-radius:8px;padding:4px 10px;font-size:14px}
+.chip small{color:var(--mute);margin-right:5px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px;display:grid;grid-template-columns:auto 1fr;gap:14px}
+.card.top{border-color:var(--teal)}
+.score{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:20px;background:conic-gradient(var(--teal) calc(var(--p)*1%),var(--teal2) 0)}
+.score span{width:46px;height:46px;border-radius:50%;background:var(--card);display:grid;place-items:center}
+.why{margin:8px 0 0;padding:0;list-style:none;font-size:14.5px}
+.why li{padding-left:20px;position:relative}
+.why li:before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:700}
+.why li.no:before{content:"–";color:var(--amberink)}
+.bars{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:12px;font-size:12px;color:var(--mute)}
+.bar{height:6px;border-radius:3px;background:var(--teal2);margin-top:3px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--teal)}
+.acts{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.acts a{border:1px solid var(--teal);border-radius:8px;padding:6px 12px;text-decoration:none;font-size:14px;font-weight:600}
+.badge{display:inline-block;font-size:12px;background:var(--teal);color:var(--on);padding:2px 8px;border-radius:6px;margin-left:6px;vertical-align:middle}
+.empty{padding:20px;text-align:center;color:var(--mute)}
+section{margin-top:40px}
+.hl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:14px}
+.hl div{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px;font-size:14.5px}
+.hl b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:24px;color:var(--teal)}
+ol{padding-left:20px}ol li{margin-bottom:8px}
+.foot{margin-top:30px;color:var(--mute);font-size:13px}
+@media(max-width:480px){.card{grid-template-columns:1fr}.bars{grid-template-columns:repeat(3,1fr)}.sel{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#q">Skip to search</a>
+<div class="wrap">
+<header><a class="brand" href="#">CareMatch</a><nav><a href="#help">Helplines</a><a href="#how">How it works</a><button class="tg" id="tg" aria-label="Change colour theme">◐ Auto</button></nav></header>
+
+<h1>Tell us what you need. We’ll find care that fits your life.</h1>
+<p class="lead">Describe the care you’re looking for in your own words, such as the problem, timing, mobility, or budget. CareMatch ranks Delhi hospitals and explains why each one fits.</p>
+
+<div class="box">
+<div class="sel">
+<label>Starting from<select id="loc"></select></label>
+<label>Service<select id="svc"></select></label>
+</div>
+<textarea id="q" aria-label="Describe the healthcare you need" placeholder="e.g. My mother has knee pain, uses a walker, and we want an affordable option."></textarea>
+<div class="row"><span class="meta">Tip: press <kbd>Ctrl</kbd> + <kbd>Enter</kbd> to search</span><button class="go" id="go">Find care</button></div>
+</div>
+<div class="exs" id="exs"><span class="meta">Or try an example:</span></div>
+<div class="safe">CareMatch helps you find and reach care. It does not diagnose, prescribe, or replace a doctor. In an emergency call <b><a href="tel:112">112</a></b> or an ambulance on <b><a href="tel:102">102</a></b>.</div>
+
+<div id="out" aria-live="polite"></div>
+
+<section id="help">
+<h2>Free helplines &amp; public health services</h2>
+<p class="meta">Official Government of India numbers. Calls to these numbers are free.</p>
+<div class="hl">
+<div><b><a href="tel:112">112</a></b>Emergency Response Support System: police, fire and ambulance through one number, anywhere in India, 24×7.</div>
+<div><b><a href="tel:102">102</a></b>Ambulance in Delhi (CATS). Many other states use <a href="tel:108">108</a>.</div>
+<div><b><a href="tel:14416">14416</a></b><strong>Tele-MANAS</strong>: free, confidential mental-health support, 24×7, in many Indian languages. Also on 1-800-891-4416.</div>
+<div><b><a href="tel:14555">14555</a></b><strong>Ayushman Bharat PM-JAY</strong>: up to ₹5 lakh per family per year for hospital treatment at empanelled hospitals. All citizens aged 70+ are eligible regardless of income. <a href="https://beneficiary.nha.gov.in" target="_blank" rel="noopener">Check eligibility</a></div>
+<div><b>eSanjeevani</b>The Health Ministry’s free online doctor consultation service. <a href="https://esanjeevani.mohfw.gov.in" target="_blank" rel="noopener">Consult a doctor online</a></div>
+<div><b>Jan Aushadhi</b>Government stores selling quality generic medicines, often 50–90% cheaper than branded ones. <a href="https://janaushadhi.gov.in" target="_blank" rel="noopener">Find a store</a></div>
+</div>
+</section>
+
+<section id="how">
+<h2>How CareMatch ranks hospitals</h2>
+<ol>
+<li><strong>Understands your words.</strong> It picks out the service you need (for example, knee pain → orthopaedics), plus timing, budget, mobility and distance preferences.</li>
+<li><strong>Scores each hospital on five things:</strong> service fit, distance from your starting point, availability, cost, and step-free access. Whatever you mention gets extra weight.</li>
+<li><strong>Explains every match</strong> with ✓ for what fits and – for what may not, so you decide.</li>
+</ol>
+<p>Government hospitals are free or nearly free but usually register OPD patients only in the morning and can be crowded. Private and not-for-profit hospitals cost more but often see patients into the evening. Hindi and English are widely used at these hospitals. For other languages, ask the help desk.</p>
+</section>
+
+<p class="foot">Built for Innovate India Hackathon 2026. Hospital names and locations are from public knowledge; coordinates are approximate. Fees, OPD hours and access details are typical ranges that change often, so <strong>always call the hospital to confirm before you travel</strong>. Distances are approximate straight-line distances.</p>
+</div>
+
+<script>
+const G="Government",C="Charitable",V="Private";
+const ALL=["general","orthopedics","cardiology","dermatology","pediatrics","gynecology","ent","ophthalmology","mental health","dentistry"];
+const H=[
+{n:"AIIMS New Delhi",a:"Ansari Nagar",la:28.5672,lo:77.2100,t:G,s:ALL,fee:10,eve:0,hrs:"OPD mornings, weekdays"},
+{n:"Safdarjung Hospital",a:"Ansari Nagar West",la:28.5686,lo:77.2064,t:G,s:["general","orthopedics","dermatology","gynecology","pediatrics","ent","ophthalmology"],fee:10,eve:0,hrs:"OPD mornings"},
+{n:"Dr. Ram Manohar Lohia Hospital",a:"Connaught Place area",la:28.6256,lo:77.2000,t:G,s:["general","dermatology","ent","ophthalmology","gynecology","pediatrics","cardiology"],fee:10,eve:0,hrs:"OPD mornings"},
+{n:"LNJP Hospital",a:"Delhi Gate",la:28.6427,lo:77.2394,t:G,s:["general","orthopedics","pediatrics","gynecology","ent"],fee:10,eve:0,hrs:"OPD mornings"},
+{n:"GTB Hospital",a:"Dilshad Garden",la:28.6842,lo:77.3087,t:G,s:["general","orthopedics","cardiology","ent","dermatology"],fee:10,eve:0,hrs:"OPD mornings"},
+{n:"Deen Dayal Upadhyay Hospital",a:"Hari Nagar",la:28.6270,lo:77.1200,t:G,s:["general","pediatrics","gynecology","orthopedics"],fee:10,eve:0,hrs:"OPD mornings"},
+{n:"G.B. Pant Hospital (GIPMER)",a:"Jawaharlal Nehru Marg",la:28.6385,lo:77.2385,t:G,s:["cardiology"],fee:10,eve:0,hrs:"OPD mornings"},
+{n:"Lady Hardinge Medical College & Hospital",a:"Shaheed Bhagat Singh Marg",la:28.6340,lo:77.2025,t:G,s:["gynecology","pediatrics","general"],fee:10,eve:0,hrs:"OPD mornings"},
+{n:"Kalawati Saran Children’s Hospital",a:"Bangla Sahib Marg",la:28.6347,lo:77.2004,t:G,s:["pediatrics"],fee:10,eve:0,hrs:"OPD mornings"},
+{n:"IHBAS",a:"Dilshad Garden",la:28.6840,lo:77.3180,t:G,s:["mental health"],fee:10,eve:0,hrs:"OPD mornings"},
+{n:"Maulana Azad Institute of Dental Sciences",a:"Bahadur Shah Zafar Marg",la:28.6358,lo:77.2385,t:G,s:["dentistry"],fee:10,eve:0,hrs:"OPD mornings"},
+{n:"Guru Nanak Eye Centre",a:"Maharaja Ranjit Singh Marg",la:28.6370,lo:77.2370,t:G,s:["ophthalmology"],fee:10,eve:0,hrs:"OPD mornings"},
+{n:"Dr. Shroff’s Charity Eye Hospital",a:"Daryaganj",la:28.6420,lo:77.2410,t:C,s:["ophthalmology"],fee:300,eve:0,hrs:"OPD daytime"},
+{n:"Sir Ganga Ram Hospital",a:"Old Rajinder Nagar",la:28.6380,lo:77.1890,t:C,s:ALL,fee:800,eve:1,hrs:"Appointments incl. evenings"},
+{n:"Max Super Speciality Hospital",a:"Saket",la:28.5275,lo:77.2119,t:V,s:ALL,fee:1200,eve:1,hrs:"Appointments incl. evenings"},
+{n:"Indraprastha Apollo Hospital",a:"Sarita Vihar",la:28.5415,lo:77.2845,t:V,s:ALL,fee:1200,eve:1,hrs:"Appointments incl. evenings"},
+{n:"Fortis Escorts Heart Institute",a:"Okhla",la:28.5604,lo:77.2765,t:V,s:["cardiology","general"],fee:1200,eve:1,hrs:"Appointments incl. evenings"}
+];
+const LOC=[["Connaught Place",28.6315,77.2167],["Kashmere Gate",28.6675,77.2282],["Karol Bagh",28.6519,77.1909],["Lajpat Nagar",28.5677,77.2437],["Saket",28.5245,77.2066],["Dwarka",28.5810,77.0460],["Rohini",28.7380,77.1130]];
+const LABEL={general:"General physician",orthopedics:"Orthopaedics (bone & joint)",cardiology:"Cardiology (heart)",dermatology:"Dermatology (skin)",pediatrics:"Paediatrics (children)",gynecology:"Women’s health",ent:"ENT (ear, nose, throat)",ophthalmology:"Eye care","mental health":"Mental health",dentistry:"Dental care"};
+const SPEC={orthopedics:/knee|joint|bone|back pain|spine|fracture|ortho|arthritis|shoulder|hip/,dermatology:/skin|rash|acne|itch|eczema|derma/,pediatrics:/child|kid|baby|infant|toddler|pediatric|paediatric|son\b|daughter/,ophthalmology:/\beyes?\b|vision|eyesight|cataract/,dentistry:/tooth|teeth|dental|dentist|gum/,cardiology:/heart|cardio|blood pressure|\bbp\b|palpitation/,gynecology:/pregnan|period|gyne|maternity|women/,"mental health":/anxiety|depress|stress|therapy|counsel|mental|panic/,ent:/\bear\b|\bnose\b|throat|sinus|\bent\b|hearing/,general:/fever|cold|cough|general|check-?up|diabetes|sugar|thyroid|doctor|physician/};
+const EMERG=/chest pain|can.?t breathe|cannot breathe|difficulty breathing|unconscious|severe bleeding|heavy bleeding|stroke|seizure|overdose|suicid|want to die|choking/;
+const EX=["My mother has knee pain, uses a walker, and we want an affordable option","Heart check-up, preferably evening, near Saket","Skin rash on my arms, need a dermatologist, low cost","Feeling very anxious and stressed, want to talk to someone","I have chest pain and can’t breathe"];
+const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+$("loc").innerHTML=LOC.map((l,i)=>'<option value="'+i+'">'+l[0]+'</option>').join("");
+$("svc").innerHTML='<option value="auto">Detect from my words</option>'+Object.keys(LABEL).map(k=>'<option value="'+k+'">'+LABEL[k]+'</option>').join("");
+EX.forEach((e,i)=>{const b=document.createElement("button");b.className="ex";b.textContent=e.length>50?e.slice(0,48)+"…":e;b.onclick=()=>{$("q").value=e;run()};$("exs").appendChild(b)});
+
+function km(a,b,c,d){const r=Math.PI/180,x=(c-a)*r,y=(d-b)*r,h=Math.sin(x/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin(y/2)**2;return 12742*Math.asin(Math.sqrt(h))}
+function parse(t){t=t.toLowerCase();
+ const r={spec:null,eve:/evening|after work|night|late/.test(t),morn:/morning|early/.test(t),mob:/mobility|wheelchair|walker|cannot walk|can.?t walk|stairs|elderly|senior|disab|crutch|limp/.test(t),cheap:/afford|cheap|low.?cost|budget|free|inexpensive|government|low fee/.test(t),near:/near|close|walking distance|local/.test(t),max:null};
+ for(const k in SPEC)if(SPEC[k].test(t)){r.spec=k;break}
+ const m=t.match(/(?:under|below|within|max|less than)\s*(?:₹|rs\.?|inr)?\s*(\d{2,5})/);if(m)r.max=+m[1];return r}
+
+function score(h,r,d){const x={},R=[];
+ if(r.spec){const ok=h.s.includes(r.spec);x.fit=ok?(h.s.length<=2?100:85):(h.s.includes("general")?25:0);R.push([ok,ok?"Offers "+LABEL[r.spec]:"Does not list "+LABEL[r.spec]]);}else x.fit=60;
+ x.dist=Math.max(0,100-d*5);R.push([d<=8,d.toFixed(1)+" km away (straight line)"]);
+ if(r.eve){x.avail=h.eve?100:15;R.push([h.eve,h.eve?"Evening appointments available":"Usually morning OPD only"]);}
+ else if(r.morn){x.avail=h.eve?60:100;}else x.avail=h.eve?80:65;
+ const lim=r.max||(r.cheap?500:null);x.cost=Math.max(0,100-h.fee/14);
+ const f=h.fee<=20?"OPD fee about ₹10–50 (typical)":"Consultation about ₹"+h.fee.toLocaleString("en-IN")+" (typical)";
+ if(lim){const ok=h.fee<=lim;x.cost=ok?100-h.fee/lim*25:Math.max(0,40-(h.fee-lim)/lim*60);R.push([ok,f+(ok?", within budget":", above your budget")]);}else R.push([h.fee<=600,f]);
+ x.acc=r.mob?85:70;if(r.mob)R.push([1,"Large hospital, usually has lifts and ramps. Call to confirm"]);
+ R.push([1,h.t+" hospital"]);
+ const w={fit:34,dist:r.near?28:16,avail:r.eve||r.morn?20:10,cost:r.cheap||r.max?22:10,acc:r.mob?14:6},T=Object.values(w).reduce((a,b)=>a+b,0);
+ let s=0;for(const k in w)s+=x[k]*w[k];s/=T;if(r.spec&&x.fit===0)s*=.4;
+ return{s:Math.round(s),x,R}}
+
+function run(){const t=$("q").value.trim(),out=$("out");
+ if(!t&&$("svc").value==="auto"){out.innerHTML='<div class="empty">Type what you need, or tap an example above.</div>';return}
+ if(EMERG.test(t.toLowerCase())){out.innerHTML='<div class="emerg"><b>This sounds like it may be an emergency.</b><br>Call <b><a href="tel:112">112</a></b> now (or an ambulance on <b><a href="tel:102">102</a></b>), or go to the nearest emergency department. Don’t wait for an appointment. CareMatch cannot assess emergencies.<br>If you are in distress or thinking of harming yourself, <a href="tel:14416">Tele-MANAS 14416</a> is free and open 24×7.</div>';return}
+ const r=parse(t),sv=$("svc").value;if(sv!=="auto")r.spec=sv;
+ const L=LOC[$("loc").value];
+ const ch=[["Service",r.spec?LABEL[r.spec]:"General care (not specified)"],["Starting from",L[0]]];
+ if(r.eve)ch.push(["Timing","Evening"]);if(r.morn)ch.push(["Timing","Morning"]);if(r.mob)ch.push(["Access","Mobility-friendly"]);if(r.cheap||r.max)ch.push(["Budget",r.max?"Up to ₹"+r.max:"Affordable"]);if(r.near)ch.push(["Distance","Nearby preferred"]);
+ const res=H.map(h=>{const d=km(L[1],L[2],h.la,h.lo);return{h,d,...score(h,r,d)}}).sort((a,b)=>b.s-a.s).slice(0,5);
+ let o='<h2>What we understood</h2><div class="und">'+ch.map(c=>'<span class="chip"><small>'+c[0]+'</small>'+esc(c[1])+'</span>').join("")+'</div><h2 style="margin-bottom:12px">Best matches for you</h2>';
+ res.forEach((e,i)=>{const h=e.h,q=encodeURIComponent(h.n+", "+h.a+", Delhi");
+  o+='<div class="card'+(i?'':' top')+'"><div class="score" style="--p:'+e.s+'"><span>'+e.s+'</span></div><div><h3>'+esc(h.n)+(i?'':'<span class="badge">Best fit</span>')+'</h3><div class="meta">'+esc(h.a)+' · '+esc(h.hrs)+'</div><ul class="why">'+e.R.map(x=>'<li class="'+(x[0]?'':'no')+'">'+esc(x[1])+'</li>').join("")+'</ul><div class="bars">'+[["Service fit","fit"],["Distance","dist"],["Availability","avail"],["Cost","cost"],["Access","acc"]].map(b=>'<div>'+b[0]+'<div class="bar"><i style="width:'+Math.round(e.x[b[1]])+'%"></i></div></div>').join("")+'</div><div class="acts"><a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin='+L[1]+','+L[2]+'&destination='+q+'">Get directions</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query='+q+'">View on map</a></div></div></div>'});
+ o+='<div class="safe">Next step: call the hospital to confirm OPD timings, fees and access before you travel. A doctor will assess your condition. CareMatch only helps you reach them.</div>';
+ out.innerHTML=o;out.scrollIntoView({behavior:"smooth",block:"start"})}
+$("go").onclick=run;
+$("q").addEventListener("keydown",e=>{if(e.key==="Enter"&&(e.ctrlKey||e.metaKey))run()});
+const TH=["auto","light","dark"],TL={auto:"◐ Auto",light:"☀ Light",dark:"☾ Dark"};let ti=0;
+$("tg").onclick=()=>{ti=(ti+1)%3;const m=TH[ti];if(m==="auto")document.documentElement.removeAttribute("data-theme");else document.documentElement.setAttribute("data-theme",m);$("tg").textContent=TL[m]};
+</script>
+</body>
+</html>
