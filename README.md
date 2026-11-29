@@ -4,7 +4,7 @@
 
 Built for the Innovate India Hackathon 2026 (Healthcare & Medical Technology). Individual participation.
 
-Live demo: *paste your Netlify link here*
+Live demo: https://customizable-website-29754b.netlify.app
 
 ## The problem
 
