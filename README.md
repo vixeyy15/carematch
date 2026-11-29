@@ -4,7 +4,7 @@
 
 Built for the Innovate India Hackathon 2026 (Healthcare & Medical Technology). Individual participation.
 
-Live demo: (https://lighthearted-ganache-6cb545.netlify.app)
+Live demo: https://lighthearted-ganache-6cb545.netlify.app
 
 ## The problem
 
